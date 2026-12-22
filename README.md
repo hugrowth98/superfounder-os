@@ -3,11 +3,11 @@
 **Le système d'exploitation de croissance d'un dirigeant B2B, avec l'IA en bras droit.**
 
 [![Licence MIT](https://img.shields.io/badge/licence-MIT-yellow.svg)](LICENSE)
-[![43 skills](https://img.shields.io/badge/skills-43-blue.svg)](#ce-que-contient-le-dépôt)
+[![43 skills](https://img.shields.io/badge/skills-46-blue.svg)](#ce-que-contient-le-dépôt)
 [![Claude Code](https://img.shields.io/badge/pour-Claude%20Code-black.svg)](https://www.anthropic.com/claude-code)
 [![validate-skills](https://github.com/hugrowth98/superfounder-os/actions/workflows/validate.yml/badge.svg)](https://github.com/hugrowth98/superfounder-os/actions/workflows/validate.yml)
 
-Le rôle d'un dirigeant tient en deux verbes : vendre, et construire des systèmes. Ce dépôt contient les systèmes. Un workspace Claude Code complet, prêt à ouvrir, avec 43 skills utilisés chaque semaine sur un vrai business (dont sept masters et leurs cinquante-trois sous-skills) : un second cerveau que l'IA lit avant chaque tâche, une machine de prospection, une machine de contenu.
+Le rôle d'un dirigeant tient en deux verbes : vendre, et construire des systèmes. Ce dépôt contient les systèmes. Un workspace Claude Code complet, prêt à ouvrir, avec 46 skills utilisés chaque semaine sur un vrai business (dont sept masters et leurs cinquante-trois sous-skills) : un second cerveau que l'IA lit avant chaque tâche, une machine de prospection, une machine de contenu.
 
 Tout est en français, pensé pour un dirigeant qui ne code pas. Vous écrivez des phrases dans le chat, Claude fait le travail technique.
 
@@ -20,7 +20,7 @@ Superfounder OS met l'IA là où elle a le plus d'impact pour un dirigeant, en t
 | Module | Ce que vous installez | La phrase à taper | Où |
 |---|---|---|---|
 | **Le second cerveau** | Qui vous êtes, votre offre, vos départements, vos projets, vos clients, votre voix, dans des fichiers que Claude lit avant chaque tâche. Sans ça, l'IA plafonne à 50 %. Avec, vous démarrez à 80 %. | `Installe mon second cerveau` | racine |
-| **La prospection (module GTM)** | Quatre masters de méthode (construire une liste, détecter des signaux, cold email, cold call) avec leurs sous-skills et leurs ressources (13 frameworks, 34 templates, 137 déclencheurs), et dix-sept skills d'exécution qui appellent vos outils (dont un constructeur de requêtes Sales Navigator, son export en CSV, et la recherche précise par Ocean.io ou Prospeo). Vous parlez en phrases simples, sans nommer d'outil. | `Installe ma prospection` | racine |
+| **La prospection (module GTM)** | Quatre masters de méthode (construire une liste, détecter des signaux, cold email, cold call) avec leurs sous-skills et leurs ressources (13 frameworks, 34 templates, 137 déclencheurs), et dix-sept skills d'exécution qui appellent vos outils (dont un constructeur de requêtes Sales Navigator, son export en CSV, et la recherche précise par Ocean.io ou Prospeo). Par-dessus, le GTM Brain : votre stratégie go-to-market (offres, ICP en trois tiers, exclusions, signaux, messages) et le suivi de vos campagnes jusqu'au rendez-vous, avec une carte visuelle et un passage automatique chaque lundi (`gtm-strategy`, `gtm-brain`, `gtm-gardener`). Vous parlez en phrases simples, sans nommer d'outil. | `Installe ma prospection` | racine |
 | **Le contenu** | Le Content Brain, un dossier qui réunit votre stratégie et ses piliers, votre veille, une base de connaissances tirée de vos posts, de vos calls et de votre vécu, vos idées et votre calendrier éditorial avec les chiffres de chaque post. Trois skills le font vivre : `installer-contenu`, `strategie-contenu` (il lit votre second cerveau, propose, puis vous challenge en interview) et `clean-content` (le passage du lundi). Par-dessus, le master `linkedin` et ses dix-sept sous-skills (veille hebdomadaire de vos newsletters et chaînes avec brief en six sections, idées, interview du vécu, hooks, un sous-skill par intention de post, formats, fins de post, optimisation, cadence, engagement, recyclage, profil, analyse de vos performances), le master `infographie` (un post en visuel aux couleurs de votre charte, image générée par OpenAI ou fal.ai) et `planifier-post` (programmation sur Publora avec les bonnes pratiques). Chaque post part de vos fiches, dans votre voix. | `Installe mon contenu` | racine |
 
 Le second cerveau se fait en premier. Les deux autres le lisent et n'interviewent que sur ce qui manque, dans l'ordre que vous voulez. Le détail de chaque module est dans [docs/](docs/).

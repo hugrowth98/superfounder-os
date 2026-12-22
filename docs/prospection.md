@@ -45,6 +45,23 @@ Un master est un skill qui connaît une méthode entière et route votre demande
 | Cold email | premier contact, relances, objets, personnalisation par persona, délivrabilité | "Écris une séquence de 3 emails pour cette liste" ; "Relance ceux qui n'ont pas répondu, dans ma voix" ; "Cet email sent l'IA, corrige-le" |
 | Cold call | script d'appel, objections, no-show, brief avant appel, débrief après | "Prépare l'appel avec Marie Dupont de Transactis" ; "Il m'a dit envoyez-moi un mail, je réponds quoi ?" ; "Débriefe cet appel : voici mes notes" ; "Mon rendez-vous de 14h n'est pas venu" |
 
+## Le GTM Brain : la mémoire de votre go-to-market
+
+Un dossier, `05_Departements/Go-to-Market/GTM-Brain/`, qui garde votre stratégie et ce qui marche. Vous le lisez dans Obsidian, ou par sa carte visuelle (`Carte-GTM-Brain.html`).
+
+| Dossier | La question |
+|---|---|
+| `Offres/` | Qu'est-ce que je vends, et qu'est-ce que j'offre pour y amener ? (fonctionnalités, problèmes résolus, bénéfices par tier) |
+| `Marche/` | Où je joue, et contre qui ? (preuves, vraies alternatives, concurrents, influenceurs) |
+| `Cibles/` | À qui je vends ? (ICP en trois tiers, exclusions, requêtes booléennes) |
+| `Messages/` | Qu'est-ce que je leur dis ? (problème, cause, conséquence ; objections ; templates et réponses types) |
+| `Signaux/` | Pourquoi maintenant ? (chaque signal avec ses points) |
+| `Outils/` | Avec quoi je le fais ? (état, limites, recettes) |
+| `Campagnes/` | Qu'est-ce que je lance ? (une campagne, ses vagues datées, leurs chiffres) |
+| `Resultats/` | Qu'est-ce qui marche ? (objectifs, tableau de bord par campagne, signal, tier et template, funnel) |
+
+Trois phrases : "Définis ma stratégie go-to-market" (`gtm-strategy`), puis "Crée mon GTM Brain" (`gtm-brain`), puis chaque lundi "Mets à jour mon GTM Brain" (`gtm-gardener`, à planifier). Les chiffres sont calculés par un script, jamais écrits à la main ; rien ne change dans votre stratégie sans votre accord (`Resultats/A-valider.md`).
+
 ## Où vont les fichiers
 
 - Vos listes, enrichissements, offres d'emploi, engagements, technos et pubs : `05_Departements/Go-to-Market/Listes-prospection/`, un CSV par étape, nommé par ce qu'il contient et daté.

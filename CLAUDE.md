@@ -158,6 +158,7 @@ Lire `10_Skills/<nom>/SKILL.md` avant d'appliquer un rituel.
 |---|---|---|
 | Fin de session | `/done` | extrait décisions, faits, préférences, contradictions, ressources ; écrit le journal du jour ; réécrit Où on en est, date les décisions dans Cadre, coche les Étapes ; ajoute une ligne au `_log.md` ; propose l'archivage d'un projet fini |
 | Le lundi | `clean-content` | le passage du Content Brain : inbox, nouveaux calls et propositions en fiches, chiffres des posts publiés, veille, pages de piliers et carte reconstruites, rapport |
+| Le lundi | `gtm-gardener` | le passage du GTM Brain : campagnes et chiffres relevés dans les outils, RDV comptés par vague, tableau de bord, objectifs, apprentissages proposés, carte |
 | Le vendredi | `/weekly-review` | bilan, report des cases non cochées, plan de la semaine jour par jour |
 | Le soir, pour ceux qui aiment | `/daily-review` | énergie, victoires, frictions, focus du lendemain |
 | Inbox pleine | `/inbox-processor` | route chaque item vers un projet, un département, un client, les ressources ou l'archive |
@@ -165,7 +166,7 @@ Lire `10_Skills/<nom>/SKILL.md` avant d'appliquer un rituel.
 | Une fois par mois, ou avant de reprendre un dossier | `/lint` | santé du workspace ; avec un dossier en argument, audit de son contexte |
 | Source qui mérite de durer | `/notes-permanentes` | une page dans `08_Ressources/Veille/wiki/` |
 | Tâche faite trois fois à la main | `/create-skill` | en fait un skill dans `10_Skills/` |
-| Cartographier ses process | `/map-process` | par fréquence, pour décider où mettre l'IA |
+| Cartographier ses process | `/cartographie-process` | par fréquence, pour décider où mettre l'IA |
 | Nouvel outil | `/connect-mcp` | installe le serveur MCP |
 
 Le ruissellement de `/done` : le journal (direct), la note du dossier (direct), son `_log.md` (direct), puis `01_About-Me/` et `02_Contexte/` en diff validé. En cas de contradiction entre un fichier et la conversation, l'info la plus récente gagne. Une tâche, une session, puis `/done`.
@@ -176,7 +177,7 @@ Les skills vivent dans `10_Skills/`, un dossier par skill. `.claude/skills` (Cla
 
 ## 12. Le module GTM (prospection)
 
-Quatre masters de méthode, une installation, dix-sept skills d'exécution, tous dans `10_Skills/`. Un master décrit le travail en verbes ; un skill d'exécution lit `05_Departements/Go-to-Market/OUTILS.md` pour savoir quel outil appeler.
+Quatre masters de méthode, une installation, dix-sept skills d'exécution, tous dans `10_Skills/`. Un master décrit le travail en verbes ; un skill d'exécution lit `05_Departements/Go-to-Market/OUTILS.md` pour savoir quel outil appeler. Le GTM Brain (`05_Departements/Go-to-Market/GTM-Brain/`) tient la stratégie et la mémoire du module : offres et bénéfices, marché, ICP en trois tiers et exclusions, messages (problème, cause, conséquence), signaux et leurs points, outils, campagnes et vagues, objectifs et résultats. Trois skills : `gtm-strategy` (lit ce qui existe, interviewe sur ce qui manque, écrit la stratégie), `gtm-brain` (crée le brain par `gtm_brain.py init`, y range la stratégie, importe les campagnes passées, calcule le tableau de bord et la carte) et `gtm-gardener` (le passage du lundi : relève les outils, compte les RDV par vague, recalcule, propose les apprentissages). Sa structure est dans `10_Skills/gtm-brain/references/gtm-brain-structure.md`.
 
 | Master | Ce qu'il fait | Se déclenche sur |
 |---|---|---|

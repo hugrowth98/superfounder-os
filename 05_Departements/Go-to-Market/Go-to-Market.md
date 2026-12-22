@@ -45,5 +45,6 @@ Règle absolue : rien ne part vers l'extérieur sans un oui explicite sur un éc
 
 ## Key Notes
 
+- [[GTM-Brain]] : la stratégie go-to-market et le suivi des campagnes
 - [[Vente]]
 - [[Marketing]]

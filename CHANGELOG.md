@@ -3,6 +3,21 @@
 Toutes les évolutions notables de ce dépôt sont documentées ici.
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versions selon [SemVer](https://semver.org/lang/fr/).
 
+## [7.1.0] - 2026-12-02
+
+Le module GTM a maintenant sa mémoire : un GTM Brain qui tient votre stratégie go-to-market et suit chaque campagne jusqu'au rendez-vous.
+
+### Ajouté
+- `gtm-strategy` : lit ce qui existe déjà (vos templates, votre second cerveau, vos calls, votre CRM, vos outils GTM, votre site), puis vous interviewe sur ce qui manque, une question à la fois : objectifs, offres et portes d'entrée, fonctionnalités et bénéfices, vraies alternatives, influenceurs, ICP en trois tiers, exclusions, problème-cause-conséquence, signaux. Écrit un fichier de stratégie.
+- `gtm-brain` : crée le GTM Brain (`05_Departements/Go-to-Market/GTM-Brain/`, huit dossiers : Offres, Marché, Cibles, Messages, Signaux, Outils, Campagnes, Résultats), y range la stratégie en fiches reliées, importe vos campagnes passées, teste vos outils, calcule le premier tableau de bord et la carte visuelle.
+- `gtm-gardener` : le passage du lundi. Relève les campagnes et leurs chiffres dans vos outils, compte les rendez-vous de chaque vague (agenda, notes de réunion, CRM), recalcule le tableau de bord par campagne, signal, tier d'ICP et template, l'écart à vos objectifs et le nombre de contacts par semaine nécessaire, propose les apprentissages.
+- `gtm_brain.py` : `init` (squelette vide, n'écrase rien), `releve`, `analyse`, `liens` (rétroliens en bas de chaque fiche), `carte` (arbre radial, liens croisés au survol, clic vers Obsidian), `sante`.
+
+## [7.0.2] - 2026-11-30
+
+### Modifié
+- Le skill `map-process` devient `cartographie-process` : la commande est maintenant `/cartographie-process`. Le fonctionnement ne change pas.
+
 ## [7.0.1] - 2026-11-25
 
 `01_Strategie/` ne se remplit plus de pages : une page par pilier, rangée dans `Piliers/`, et plus aucune page par sujet.

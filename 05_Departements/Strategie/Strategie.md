@@ -28,7 +28,7 @@ Ne va pas ici : une propale qui applique l'offre à un prospect ([[Vente]]), le 
 
 Une réflexion part de `08_Ressources/templates/reflexion.md`. Une étude ou une analyse se nomme `Analyse-Sujet_YYYY-MM-DD.md`. Une décision qui change le prix ou l'offre est proposée en diff sur `02_Contexte/Offer-Positioning.md` et `01_About-Me/my-company.md`, jamais écrite directement.
 
-Skills : `map-process` pour cartographier vos process et décider où mettre l'IA.
+Skills : `cartographie-process` pour cartographier vos process et décider où mettre l'IA.
 
 ## Où on en est
 

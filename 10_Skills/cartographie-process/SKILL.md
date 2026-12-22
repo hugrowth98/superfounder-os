@@ -1,11 +1,11 @@
 ---
-name: map-process
+name: cartographie-process
 description: Cartographier tous les process recurrents (perso et pro) par frequence, et reflechir a leur optimisation avec l'IA. Produit une cartographie dans 05_Departements/Strategie/.
 user-invocable: true
 context: main
 ---
 
-# Map Process
+# Cartographie des process
 
 Tu guides l'utilisateur pour cartographier ses process et reflechir a leur amplification par l'IA.
 
